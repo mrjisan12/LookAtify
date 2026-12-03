@@ -1,0 +1,74 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+backend/.venv/
+backend/venv/
+build/
+eggs/
+.eggs/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Testing, coverage, and type/lint caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+.tox/
+.nox/
+
+# Weights, model checkpoints, and experiment caches (DeepGaze weights are ~400 MB)
+backend/weights/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.npy
+*.npz
+*.pkl
+*.pickle
+
+# Environment & secrets (keep *.env.example templates tracked)
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+package-lock.json
+
+# Build & extension packaging output
+dist/
+web-ext-artifacts/
+*.xpi
+*.crx
+*.zip
+
+# Logs and temporary script outputs
+.tmp-logs/
+*.log
+
+# Editors and OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
